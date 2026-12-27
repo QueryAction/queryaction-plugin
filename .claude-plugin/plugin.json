@@ -1,0 +1,12 @@
+{
+  "name": "queryaction",
+  "displayName": "QueryAction",
+  "version": "1.1.0",
+  "description": "Grow your site from your agent: GA4 and Google Search Console analytics, PageSpeed audits, keyword, backlink and competitor research, AI visibility checks and weekly reports via the QueryAction remote MCP.",
+  "author": { "name": "QueryAction", "url": "https://queryaction.com" },
+  "homepage": "https://queryaction.com",
+  "privacyPolicyUrl": "https://queryaction.com/privacy",
+  "repository": "https://github.com/QueryAction/queryaction-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "analytics", "google-search-console", "ga4", "pagespeed", "growth", "mcp"]
+}
