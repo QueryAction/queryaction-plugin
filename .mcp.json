@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "queryaction": {
+      "type": "http",
+      "url": "https://queryaction.com/mcp"
+    }
+  }
+}
